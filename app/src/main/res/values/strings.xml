@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">WordScramble</string>
+    <string name="title_word_scramble">Word Scramble</string>
+    <string name="label_scrambled_word">Scrambled word</string>
+    <string name="btn_unscramble">UNSCRAMBLE WORD!</string>
+    <string name="hint_enter_word">Enter word</string>
+</resources>
